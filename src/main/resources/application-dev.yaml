@@ -1,0 +1,7 @@
+spring:
+  config:
+    import: optional:file:.env[.properties]
+  datasource:
+    url: ${DATABASE_URL_DEV:jdbc:h2:mem:flight-dev}
+    username: ${DEV_USERNAME:sa}
+    password: ${DEV_PASSWORD:}

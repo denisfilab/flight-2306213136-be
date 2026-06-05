@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: flight-be
+
+  mvc:
+    hiddenmethod:
+      filter:
+        enabled: true
+
+  datasource:
+    url: ${DATABASE_URL_DEV:jdbc:h2:mem:flight-dev}
+    username: ${DEV_USERNAME:sa}
+    password: ${DEV_PASSWORD:}
+
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}
+    
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
